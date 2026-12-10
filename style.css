@@ -3,6 +3,7 @@ body {
     background-color: #101827;
     font-family: Arial, sans-serif;
     text-align: center;
+    color: white;
 }
 
 h1 {
@@ -12,6 +13,10 @@ h1 {
 
 h2 {
     color: white;
+}
+
+h3 {
+    color: #ff414d;
 }
 
 p {
@@ -26,4 +31,42 @@ button {
     border: none;
     border-radius: 8px;
     cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+    transform: scale(1.05);
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 30px auto;
+}
+
+.card {
+    background-color: #1f2937;
+    padding: 25px;
+    border-radius: 12px;
+    width: 220px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+@media screen and (max-width: 600px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 80%;
+    }
 }
