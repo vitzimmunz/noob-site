@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Minha jornada</title>
+</head><link rel="stylesheet" href="style.css">
+
+<body>
+
+    <h1>Minha jornada na programação</h1>
+
+    <h2 id="mensagem">Meu objetivo</h2>
+
+    <p>Vou aprender a criar sites!</p>
+
+    <p>
+        <strong>Meu sonho é trabalhar com tecnologia.</strong>
+    </p>
+
+<button onclick="comecar()">Começar minha jornada</button>
+
+<p id="contador">Cliques: 0</p>
+
+<button onclick="contarClique()">Contar clique</button>
+<button onclick="zerarContador()">Zerar contador</button>
+
+<h2>O que estou aprendendo</h2>
+
+<div class="container">
+
+    <div class="card">
+        <h3>HTML</h3>
+        <p>Aprendendo a criar estruturas de sites.</p>
+    </div>
+
+    <div class="card">
+        <h3>CSS</h3>
+        <p>Aprendendo a estilizar páginas.</p>
+    </div>
+
+    <div class="card">
+        <h3>JavaScript</h3>
+        <p>Aprendendo a criar interatividade.</p>
+    </div>
+
+</div>
+<script>
+
+
+
+
+
+function comecar() {
+
+    let titulo = document.getElementById("mensagem");
+
+    titulo.innerText = "Você está evoluindo na programação!";
+
+    if (titulo.style.color === "red") {
+        titulo.style.color = "blue";
+    } else {
+        titulo.style.color = "red";
+    }
+
+}
+
+let cliques = 0;
+
+function contarClique() {
+
+    cliques++;
+
+    document.getElementById("contador").innerText =
+        "Cliques: " + cliques;
+
+}
+function zerarContador() {
+    cliques = 0;
+    document.getElementById("contador").innerText =
+        "Cliques: " + cliques;
+}
+
+</script>
+
+</body>
+</html>
